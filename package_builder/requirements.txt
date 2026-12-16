@@ -40,7 +40,7 @@ lxml
 markupsafe
 matplotlib
 mock
-mysql-connector-python==8.4.0  # Matches current MySQL version
+mysql-connector-python
 git+https://github.com/mlz-ictrl/nicos-pyctl@f9a017aeecf1da00f89069f35b381f0ac985ebb8 ; platform_system=="Windows"
 numpy>=2
 p4p
