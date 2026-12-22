@@ -1,4 +1,6 @@
-epicscorelibs @ https://github.com/ISISComputingGroup/epicscorelibs/releases/download/epicscorelibs-7.0.10.99.0.2-isis/epicscorelibs-7.0.10.99.0.2-cp314-cp314-win_amd64.whl
+epicscorelibs @ https://github.com/ISISComputingGroup/epicscorelibs/releases/download/epicscorelibs-7.0.7.99.1.2-isis/epicscorelibs-7.0.7.99.1.2-cp314-cp314-win_amd64.whl
+setuptools<81  # needed for epicscorelibs - pkg_resources has been removed in >82
 pcaspy @ git+https://github.com/ISISComputingGroup/pcaspy.git
 CaChannel @ git+https://github.com/ISISComputingGroup/CaChannel.git
 numpy>=2
+
